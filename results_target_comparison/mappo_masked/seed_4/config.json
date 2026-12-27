@@ -1,0 +1,14 @@
+{
+  "method": "mappo",
+  "seed": 4,
+  "iterations": 400,
+  "steps_per_iteration": 60000,
+  "agents": 4,
+  "horizon": 200,
+  "ray": "1.13.0",
+  "torch": "2.4.1+cu118",
+  "hardware": "Tesla P100-PCIE-16GB",
+  "target_mode": "masked",
+  "target_update_period": 5,
+  "eval_seed": 42719
+}

@@ -1,0 +1,10 @@
+# 忽略本地环境、依赖下载以及运行生成的文件。
+.venv/
+__pycache__/
+.state/
+*.pyc
+*.tmp
+complete
+.run.lock
+/vmas-source.zip
+/reruns/
